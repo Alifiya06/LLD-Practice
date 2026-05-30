@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/java/org/lld/ParkingLot/PricingStrategy.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/lld/ParkingLot/PricingStrategy.java" />
+              <option name="originalContent" value="package org.lld.ParkingLot;&#10;&#10;public abstract class PricingStrategy {&#10;    public long price(ParkingSpot parkingSpot, Ticket ticket) {&#10;        return parkingSpot.getPrice();&#10;    }&#10;}&#10;" />
+              <option name="updatedContent" value="package org.lld.ParkingLot;&#10;&#10;public abstract class PricingStrategy {&#10;    public abstract long price(ParkingSpot parkingSpot, Ticket ticket);&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
